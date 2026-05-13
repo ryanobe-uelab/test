@@ -2,3 +2,5 @@ test
 I am yanobe 
 Now Im trying to use Git!!
 
+I wanna know the gap of git administration
+
